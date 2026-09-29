@@ -1,0 +1,12 @@
+**TraceableAI developer wiki**
+
+- [Home](Home)
+- [1. System overview](01-system-overview)
+- [2. The review pipeline](02-review-pipeline)
+- [3. Search and screening](03-search-and-screening)
+- [4. Evidence and report](04-evidence-and-report)
+- [5. Ledger, archive and data model](05-ledger-and-archive)
+- [6. Web app, operations and deployment](06-web-app-and-operations)
+- [7. Extending and testing](07-extending-and-testing)
+
+_Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

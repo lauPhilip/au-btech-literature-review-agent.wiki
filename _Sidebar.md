@@ -9,5 +9,6 @@
 - [6. Web app, operations and deployment](06-web-app-and-operations)
 - [7. Extending and testing](07-extending-and-testing)
 - [8. Setup and configuration](08-setup-and-configuration)
+- [9. The API and the MCP server](09-api-and-mcp)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

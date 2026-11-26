@@ -11,5 +11,6 @@
 - [8. Setup and configuration](08-setup-and-configuration)
 - [9. The API and the MCP server](09-api-and-mcp)
 - [10. Limits against overload and abuse](10-limits-and-abuse)
+- [11. Compliance](11-compliance)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

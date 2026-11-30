@@ -14,6 +14,6 @@
 - [11. Compliance](11-compliance)
 - [12. Thematic synthesis and the answers](12-thematic-synthesis)
 - [13. Accessibility](13-accessibility)
-- [14. Pages for readers: guides, the definition, the numbers and the gallery](14-reader-pages)
+- [14. Pages for readers: guides, the definition, the numbers, the comparisons and the gallery](14-reader-pages)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

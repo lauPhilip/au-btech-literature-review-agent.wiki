@@ -1,6 +1,6 @@
 # 13. Accessibility
 
-This page describes how the web app meets WCAG 2.2 level AA and how CI checks it. It was moved out of the [web app and operations page](06-web-app-and-operations) to keep that page under the 300-line limit (issue #701). The checking steps you run by hand are on the [testing page](07-extending-and-testing.md#checking-accessibility-locally), and the accessibility statement for visitors is on the [compliance page](11-compliance.md#accessibility).
+This page describes how the web app meets WCAG 2.2 level AA and how CI checks it. It was moved out of the [web app and operations page](06-web-app-and-operations) to keep that page under the 300-line limit (issue #701). The checking steps you run by hand are on the [testing page](07-extending-and-testing#checking-accessibility-locally), and the accessibility statement for visitors is on the [compliance page](11-compliance#accessibility).
 
 The app aims at WCAG 2.2 level AA. What that means in the code:
 

@@ -1,6 +1,7 @@
 **TraceableAI developer wiki**
 
 - [Home](Home)
+- [Start here](00-start-here)
 - [1. System overview](01-system-overview)
 - [2. The review pipeline](02-review-pipeline)
 - [3. Search and screening](03-search-and-screening)

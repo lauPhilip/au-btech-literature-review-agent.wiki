@@ -1,6 +1,6 @@
 # 10. Limits against overload and abuse
 
-TraceableAI runs as one IIS process on shared hosting, with no proxy in front of it. Everything that keeps a crowd or a bot from breaking it therefore lives in the app. This page describes those limits: what one network address may do per minute and per hour, how live connections and uploads are capped, the hidden field that stops simple form bots, and what is logged when something is refused. The one fair line that every review waits in, and the free quota, are on the [operations page](06-web-app-and-operations.md#limits-quota-slots-cache). The options for a CAPTCHA, which is not added, close the page.
+TraceableAI runs as one IIS process on shared hosting, with no proxy in front of it. Everything that keeps a crowd or a bot from breaking it therefore lives in the app. This page describes those limits: what one network address may do per minute and per hour, how live connections and uploads are capped, the hidden field that stops simple form bots, and what is logged when something is refused. The one fair line that every review waits in, and the free quota, are on the [operations page](06-web-app-and-operations#limits-quota-slots-cache). The options for a CAPTCHA, which is not added, close the page.
 
 ## One address, many kinds of request
 

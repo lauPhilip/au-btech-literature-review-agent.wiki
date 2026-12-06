@@ -7,7 +7,7 @@
 - [3. Search and screening](03-search-and-screening)
 - [4. Evidence and report](04-evidence-and-report)
 - [5. Ledger, archive and data model](05-ledger-and-archive)
-- [6. Web app, operations and deployment](06-web-app-and-operations)
+- [6. The web app](06-web-app-and-operations)
 - [7. Extending and testing](07-extending-and-testing)
 - [8. Setup and configuration](08-setup-and-configuration)
 - [9. The API and the MCP server](09-api-and-mcp)
@@ -18,5 +18,6 @@
 - [14. Pages for readers: guides, the definition, the numbers, the comparisons and the gallery](14-reader-pages)
 - [15. main.tex, the LaTeX pipeline and the self-check](15-paper-and-latex)
 - [16. Citation checks](16-citation-checks)
+- [17. Operations and deployment](17-operations-and-deployment)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

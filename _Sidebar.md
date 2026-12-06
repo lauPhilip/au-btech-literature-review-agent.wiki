@@ -17,5 +17,6 @@
 - [13. Accessibility](13-accessibility)
 - [14. Pages for readers: guides, the definition, the numbers, the comparisons and the gallery](14-reader-pages)
 - [15. main.tex, the LaTeX pipeline and the self-check](15-paper-and-latex)
+- [16. Citation checks](16-citation-checks)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._

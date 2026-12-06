@@ -12,7 +12,7 @@ The wiki describes the design as it is now. When you change how something works,
 | [1. System overview](01-system-overview) | The parts of the app, how a click becomes a run, and where state is kept |
 | [2. The review pipeline](02-review-pipeline) | Every step of a review, in order, from "Start review" to the finished report |
 | [3. Search and screening](03-search-and-screening) | How databases are searched, duplicates removed, and each record screened twice |
-| [4. Evidence and report](04-evidence-and-report) | Full texts, extraction and appraisal, writing the report, and checking its citations |
+| [4. Evidence and report](04-evidence-and-report) | Full texts, references, extraction and appraisal, and writing the report |
 | [5. Ledger, archive and data model](05-ledger-and-archive) | What is saved for each run, and how the archive and `main.tex` are built |
 | [6. Web app, operations and deployment](06-web-app-and-operations) | The pages, quotas, clean-up, security and how the site is deployed |
 | [7. Extending and testing](07-extending-and-testing) | How to add a source, prompt or step safely, and how the tests are organised |
@@ -24,6 +24,7 @@ The wiki describes the design as it is now. When you change how something works,
 | [13. Accessibility](13-accessibility) | What the app does for WCAG 2.2 level AA, and how CI checks it |
 | [14. Pages for readers](14-reader-pages) | The guides, the definition, the comparisons and the gallery, all written in code |
 | [15. main.tex, LaTeX and the self-check](15-paper-and-latex) | How the LaTeX paper is built and compiled, and how a finished paper checks itself |
+| [16. Citation checks](16-citation-checks) | How every citation is checked against a verbatim quote, repaired or marked, and how a reviewer edits a sentence after the run |
 
 ## The project in one paragraph
 

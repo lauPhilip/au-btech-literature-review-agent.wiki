@@ -82,7 +82,7 @@ The rest of the wiki is written for people who change the code, and most pages n
 | You are | Read next |
 |---|---|
 | A researcher who wants to run a review | Try the [live site](https://au-btech-literature-review-agent.dk), or run it yourself with [setup and configuration](08-setup-and-configuration). Then read [what the checks do and do not catch](08-setup-and-configuration#what-the-checks-do-and-do-not-catch) before you use a result |
-| A reader or reviewer of a paper the tool wrote | The two sections above, then [the citation checks](16-citation-checks), [the downloadable archive](05-ledger-and-archive#the-downloadable-archive) and [the self-check](15-paper-and-latex#the-self-check-of-a-finished-paper) |
+| A reader or reviewer of a paper the tool wrote | The two sections above, then [the citation checks](16-citation-checks), [how the answers and the conclusion are held to the evidence](18-discussion-and-answers), [the downloadable archive](05-ledger-and-archive#the-downloadable-archive) and [the self-check](15-paper-and-latex#the-self-check-of-a-finished-paper) |
 | A manager, student or other non-technical reader | This page is enough to explain the tool. [Compliance](11-compliance) says how every report states that it was written with AI, and [accessibility](13-accessibility) what the site does for every user |
 | A software developer or engineer | [System overview](01-system-overview), then [the review pipeline](02-review-pipeline), then the page for the part you change. [Extending and testing](07-extending-and-testing) has the tests and rules, and `AGENTS.md` and `ARCHITECTURE.md` at the root of the repository have the map of the code |
 | Building another tool on top of it | [The API and the MCP server](09-api-and-mcp) |

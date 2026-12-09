@@ -22,5 +22,6 @@
 - [18. The discussion, the answers and the closing sections](18-discussion-and-answers)
 - [19. The run folder of a multivocal review](19-multivocal-run-folder)
 - [20. Screening in the multivocal review](20-multivocal-screening)
+- [21. The report style every review shares](21-report-style)
 
 _Source: [docs/wiki](https://github.com/lauPhilip/au-btech-literature-review-agent/tree/master/docs/wiki) in the repository._
